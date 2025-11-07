@@ -1,0 +1,96 @@
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    background-color: #FF69B4; /* Biru soft */
+}
+
+header {
+    background-color: #FFB6C1;
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+}
+
+nav {
+    background-color: #F08080;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    perspective: 1000px; /* Perspektif 3D */
+}
+
+nav a {
+    color: white;
+    padding: 14px 20px;
+    text-decoration: none;
+    display: block;
+    margin: 5px;
+    border-radius: 8px;
+    transition: transform 0.3s, background-color 0.3s;
+    transform-style: preserve-3d;
+}
+
+/* Efek 3D saat hover */
+nav a:hover {
+    background-color: #DB7093;
+    transform: rotateX(15deg) rotateY(15deg) scale(1.1);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+}
+
+.container {
+    padding: 20px;
+}
+
+section {
+    background-color: white;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #CD5C5C;
+}
+
+.pahlawan {
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+
+.pahlawan img {
+    width: 180px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-right: 20px;
+}
+
+.pahlawan-info {
+    max-width: 700px;
+}
+
+.galeri img {
+    width: 200px;
+    margin: 10px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.galeri img:hover {
+    transform: scale(1.05);
+}
+
+footer {
+    text-align: center;
+    background-color: #DB7093;
+    color: white;
+    padding: 10px;
+    font-size: 14px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
